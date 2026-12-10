@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:25:22.488130",
+  "generated_at": "2026-12-10T23:15:37.760311",
   "cities": [
     {
       "name": "Durgapur",
@@ -10,19 +10,27 @@
       "sunny_windows": [
         {
           "kind": "sunny",
-          "start": "2026-12-10T00:00:00",
-          "end": "2026-12-12T00:00:00",
-          "duration_minutes": 2880,
+          "start": "2026-12-11T00:00:00",
+          "end": "2026-12-12T19:00:00",
+          "duration_minutes": 2580,
+          "confidence_percent": 91.2,
+          "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-12T22:00:00",
+          "end": "2026-12-13T00:00:00",
+          "duration_minutes": 120,
           "confidence_percent": 95.0,
           "confidence_label": "high confidence"
         }
       ],
       "current": {
-        "time": "2026-12-10T08:00:00",
-        "temperature_c": 19.5,
-        "humidity": 66,
-        "wind_speed": 2.6,
-        "pressure": 1005.1,
+        "time": "2026-12-11T04:00:00",
+        "temperature_c": 15.9,
+        "humidity": 87,
+        "wind_speed": 0.6,
+        "pressure": 1001.1,
         "precipitation_probability": 0
       }
     },
@@ -35,19 +43,35 @@
       "sunny_windows": [
         {
           "kind": "sunny",
-          "start": "2026-12-10T00:00:00",
-          "end": "2026-12-12T00:00:00",
-          "duration_minutes": 2880,
-          "confidence_percent": 95.0,
+          "start": "2026-12-11T00:00:00",
+          "end": "2026-12-12T15:00:00",
+          "duration_minutes": 2340,
+          "confidence_percent": 90.5,
+          "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-12T16:00:00",
+          "end": "2026-12-12T18:00:00",
+          "duration_minutes": 120,
+          "confidence_percent": 80.0,
+          "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-12T21:00:00",
+          "end": "2026-12-13T00:00:00",
+          "duration_minutes": 180,
+          "confidence_percent": 92.1,
           "confidence_label": "high confidence"
         }
       ],
       "current": {
-        "time": "2026-12-10T08:00:00",
-        "temperature_c": 19.3,
-        "humidity": 67,
-        "wind_speed": 3.6,
-        "pressure": 1003.7,
+        "time": "2026-12-11T04:00:00",
+        "temperature_c": 15.7,
+        "humidity": 85,
+        "wind_speed": 2.8,
+        "pressure": 999.6,
         "precipitation_probability": 0
       }
     },
@@ -60,19 +84,27 @@
       "sunny_windows": [
         {
           "kind": "sunny",
-          "start": "2026-12-10T00:00:00",
-          "end": "2026-12-12T00:00:00",
-          "duration_minutes": 2880,
+          "start": "2026-12-11T00:00:00",
+          "end": "2026-12-12T03:00:00",
+          "duration_minutes": 1620,
           "confidence_percent": 95.0,
+          "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-12T13:00:00",
+          "end": "2026-12-13T00:00:00",
+          "duration_minutes": 660,
+          "confidence_percent": 88.7,
           "confidence_label": "high confidence"
         }
       ],
       "current": {
-        "time": "2026-12-10T08:00:00",
-        "temperature_c": 20.6,
-        "humidity": 69,
-        "wind_speed": 2.7,
-        "pressure": 1015.8,
+        "time": "2026-12-11T04:00:00",
+        "temperature_c": 18.2,
+        "humidity": 84,
+        "wind_speed": 1.3,
+        "pressure": 1012.1,
         "precipitation_probability": 0
       }
     },
@@ -81,23 +113,40 @@
       "country": "IN",
       "latitude": 23.2324,
       "longitude": 87.8615,
-      "rain_windows": [],
+      "rain_windows": [
+        {
+          "kind": "rain",
+          "start": "2026-12-12T22:00:00",
+          "end": "2026-12-13T00:00:00",
+          "duration_minutes": 120,
+          "confidence_percent": 47.5,
+          "confidence_label": "low confidence"
+        }
+      ],
       "sunny_windows": [
         {
           "kind": "sunny",
-          "start": "2026-12-10T00:00:00",
-          "end": "2026-12-12T00:00:00",
-          "duration_minutes": 2880,
-          "confidence_percent": 95.0,
+          "start": "2026-12-11T00:00:00",
+          "end": "2026-12-12T09:00:00",
+          "duration_minutes": 1980,
+          "confidence_percent": 94.7,
           "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-12T10:00:00",
+          "end": "2026-12-12T20:00:00",
+          "duration_minutes": 600,
+          "confidence_percent": 78.6,
+          "confidence_label": "moderate confidence"
         }
       ],
       "current": {
-        "time": "2026-12-10T08:00:00",
-        "temperature_c": 19.8,
-        "humidity": 66,
-        "wind_speed": 3.8,
-        "pressure": 1013.4,
+        "time": "2026-12-11T04:00:00",
+        "temperature_c": 15.5,
+        "humidity": 90,
+        "wind_speed": 3.3,
+        "pressure": 1009.4,
         "precipitation_probability": 0
       }
     },
@@ -110,19 +159,27 @@
       "sunny_windows": [
         {
           "kind": "sunny",
-          "start": "2026-12-10T00:00:00",
-          "end": "2026-12-12T00:00:00",
-          "duration_minutes": 2880,
+          "start": "2026-12-11T00:00:00",
+          "end": "2026-12-12T04:00:00",
+          "duration_minutes": 1680,
           "confidence_percent": 95.0,
+          "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-12T10:00:00",
+          "end": "2026-12-13T00:00:00",
+          "duration_minutes": 840,
+          "confidence_percent": 88.3,
           "confidence_label": "high confidence"
         }
       ],
       "current": {
-        "time": "2026-12-10T08:00:00",
-        "temperature_c": 21.3,
-        "humidity": 60,
-        "wind_speed": 3.8,
-        "pressure": 1011.4,
+        "time": "2026-12-11T04:00:00",
+        "temperature_c": 16.9,
+        "humidity": 90,
+        "wind_speed": 4.8,
+        "pressure": 1007.4,
         "precipitation_probability": 0
       }
     }
